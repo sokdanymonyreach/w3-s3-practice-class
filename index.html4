@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for social icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <div class="profile-card">
+    <img src="https://i.pravatar.cc/150?img=3" alt="Profile Picture">
+    <h2>Sokdany Monyreach</h2>
+    <p class="bio">UI/UX Designer | Creative Thinker | Coffee Lover ☕</p>
+
+    <div class="stats">
+      <div>
+        <h3>17</h3>
+        <span>Projects</span>
+      </div>
+      <div>
+        <h3>159</h3>
+        <span>Following</span>
+      </div>
+      <div>
+        <h3>205</h3>
+        <span>Followers</span>
+      </div>
+    </div>
+
+    <div class="socials">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+
+    <button class="btn">View Profile</button>
+  </div>
+
+</body>
+</html>
